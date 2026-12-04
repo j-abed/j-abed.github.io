@@ -1,0 +1,292 @@
+---
+layout: post
+title: "The Self-Selection Trap"
+date: 2026-12-02 10:00:00 -0500
+published: true
+categories: [strategy, economics, game-theory]
+tags: [call-of-duty, dmz, market-segmentation, mechanism-design]
+permalink: /self-selection-trap
+description: "What Call of Duty can teach us about business strategy and the unintended consequences of giving customers what they want."
+excerpt: "When customers are themselves part of the product, segmentation is not merely a marketing decision. It is an exercise in ecosystem design."
+---
+
+<link rel="stylesheet" href="{{ '/assets/self-selection-trap/article.css' | relative_url }}">
+
+<div class="self-selection-article">
+<header><div class="hero">
+<div class="eyebrow">Market segmentation · Game theory · Mechanism design</div>
+
+<div class="dek">What Call of Duty can teach us about business strategy and the unintended consequences of giving customers what they want.</div>
+
+<figure class="hero-photo"><img src="https://xboxwire.thesourcemediaassets.com/sites/8/2026/06/MW4_DMZ_04_BRANDED-ce4cce944fe379072ae5-1900x1080.jpg" alt="Call of Duty DMZ promotional imagery"><figcaption>Promotional imagery · Xbox Wire / Activision</figcaption></figure>
+
+</div>
+</header>
+<main><article>
+<p class="lead">Call of Duty is a series of military-themed video games in which players compete or cooperate in simulated combat. A recent update to one of its multiplayer modes, DMZ, raises a question that extends well beyond gaming: can giving customers exactly what they ask for undermine the product they enjoy?</p>
+
+<p>The update lets players choose whether other human players can attack them in certain areas. At first glance, this seems like a sensible exercise in customer segmentation. Players who prefer missions can avoid unwanted confrontations; players who prefer competitive combat can continue to seek it. Yet the decision changes more than the rules of engagement. It changes who chooses to participate in each environment.</p>
+
+<p>When customers are themselves part of the product, segmentation is not merely a marketing decision. It is an exercise in ecosystem design.</p>
+
+<h2>01. Uncertainty was part of the product</h2>
+
+<p>DMZ is a type of multiplayer game known as an extraction shooter. Unlike a conventional competitive match, where winning usually means defeating the opposing team, an extraction shooter gives players a different goal: enter a dangerous area, complete missions or collect valuable equipment, then escape alive. Each session is called a deployment; successfully leaving is called extraction. If players fail to escape, they can lose equipment they brought in or collected. They face computer-controlled enemies as well as other human players. An encounter with another team might lead to cooperation, avoidance or confrontation.</p>
+
+<p>Gamers call fighting computer-controlled enemies PvE (player versus environment), and fighting other human players PvP (player versus player). DMZ combines both, an approach known as PvPvE. Its appeal comes partly from the fact that different players have different goals. You might be looking for supplies while another team is hunting for opponents. The possibility of a fight creates tension even when no fight occurs.</p>
+
+<p>Michael Porter’s concept of strategic fit provides a useful analogy: mutually reinforcing activities can create a distinctive position that is more valuable than any individual component.<sup><a href="#r3">3</a></sup> In DMZ, objectives give players reasons to coexist, while the possibility of conflict makes those objectives consequential.</p>
+
+<figure><div class="label">Exhibit 01 / Strategic positioning</div>
+
+<h3>A differentiated experience could fragment</h3>
+
+<div class="sub">Conceptual positioning map, not a measurement of observed gameplay.</div>
+
+<svg viewbox="0 0 600 340" role="img" aria-label="Original DMZ occupies a hybrid position, Neutral is PvE focused, and Contested may become PvP heavy"><defs><marker id="a" markerwidth="8" markerheight="8" refx="7" refy="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#53616f"></path></marker></defs><g stroke="#d8d9dd" stroke-dasharray="3 5"><path d="M75 95H570M75 175H570M240 20V270M405 20V270"></path></g><path d="M75 20V270H570" fill="none" stroke="#53616f"></path><text x="320" y="324" text-anchor="middle" font-size="17">PvP intensity →</text><text transform="translate(20 145) rotate(-90)" text-anchor="middle" font-size="17">PvE emphasis →</text><ellipse cx="310" cy="105" rx="85" ry="55" fill="#9380BB" opacity=".14"></ellipse><path d="M290 100Q200 50 145 58M335 125Q440 160 495 215" fill="none" stroke="#53616f" stroke-dasharray="6 5" marker-end="url(#a)"></path><circle cx="125" cy="55" r="10" fill="#587DB5"></circle><text x="145" y="38" font-size="19" font-weight="700">Neutral</text><circle cx="310" cy="105" r="12" fill="#9380BB"></circle><text x="310" y="143" text-anchor="middle" font-size="19" font-weight="700">Original DMZ</text><circle cx="510" cy="225" r="10" fill="#B66D91"></circle><text x="550" y="251" text-anchor="end" font-size="18" font-weight="700">Contested?</text><text x="75" y="290" font-size="14">Low</text><text x="570" y="290" text-anchor="end" font-size="14">High</text></svg>
+<figcaption>Source: Author’s conceptual analysis. Contested retains PvE mechanics; its possible repositioning reflects player behavior, not their removal.</figcaption></figure>
+
+<h2>02. A rational segmentation decision</h2>
+
+<p>On December 1, 2026, Call of Duty announced a choice of deployment modes in Hajin, effective with the December 2 update. Neutral disables combat between human players; Contested permits it. Story missions are available in Neutral, while both modes support dynamic operations and free exploration. Contested offers a 20% bonus to player and weapon experience points (XP, which help players progress and unlock upgrades), additional in-game cash and better opportunities to find valuable equipment. X01, a separate area, still permits combat between players.<sup><a href="#r1">1</a>, <a href="#r2">2</a></sup></p>
+
+<p>The commercial rationale is straightforward: reduce frustration, broaden accessibility and potentially retain players who would otherwise leave. None of these objectives is inherently misguided. The question is whether the new segmentation preserves the value enjoyed by the middle group: players who want to pursue objectives under the possibility, but not the certainty, of hostile encounters.</p>
+
+<h2>03. The composition effect</h2>
+
+<p>For this analysis, consider three groups: players who mainly want to complete missions, players who enjoy missions with the possibility of combat, and players who mainly seek fights with other humans. These are preferences, not fixed identities; someone may play differently from one session to the next.</p>
+
+<p>Suppose most mission-focused players choose Neutral. The number of combat-focused players might stay exactly the same, but they now make up a larger share of the remaining population in Contested. Players who enjoy a mixture of missions and occasional fights may find themselves fighting much more often than before, prompting some of them to switch modes too.</p>
+
+<p>Akerlof’s adverse-selection framework is a useful analogy, although DMZ is not a classic asymmetric-information market.<sup><a href="#r4">4</a></sup> Schelling’s dynamic segregation models are arguably closer: individual choices can generate substantial aggregate sorting even when participants do not intend that outcome.<sup><a href="#r5">5</a></sup></p>
+
+<figure><div class="label">Exhibit 02 / Interactive cohort model</div>
+
+<h3>PvP concentration can rise without adding PvP players</h3>
+
+<div class="sub">Start with 100 players: 40 objective-oriented, 40 hybrid and 20 combat-oriented.</div>
+
+<div class="legend">
+<span><i class="sw" style="background:#587DB5"></i>Objective</span><span><i class="sw" style="background:#9380BB"></i>Hybrid</span><span><i class="sw" style="background:#B66D91"></i>Combat</span>
+</div>
+
+<svg id="cohortflow" viewbox="0 0 600 420" role="img" aria-label="Player migration from the original shared population into Neutral and Contested deployments"></svg>
+<div class="composition-summary">
+<div>
+<small>Original combat-oriented share</small><strong>20.0%</strong><div class="track"><i style="width:20%"></i></div>
+
+</div>
+
+<span class="compare-arrow" aria-hidden="true">→</span><div>
+<small>Contested combat-oriented share</small><strong id="share">52.6%</strong><div class="track"><i id="sharebar" style="width:52.6316%"></i></div>
+
+</div>
+
+</div>
+
+<div class="insight">
+<strong id="multiple">2.63×</strong><span>Relative concentration of combat-oriented players.<br><small>The number of combat-oriented players stays at 20.</small></span>
+</div>
+
+<div class="controls">
+<label>Objective migration <output id="ov">90%</output><input id="om" type="range" min="0" max="100" step="5" value="90"></label><label>Hybrid migration <output id="hv">65%</output><input id="hm" type="range" min="0" max="100" step="5" value="65"></label>
+</div>
+
+<figcaption>Illustrative closed population; all combat-oriented players remain in Contested. Flow widths represent player counts relative to the initial 100. Adjust the sliders to see how the same population redistributes. No observed telemetry.</figcaption></figure>
+
+<h2>04. A reinforcing feedback loop</h2>
+
+<p>The composition effect becomes strategically important when it changes future choices. If a greater concentration of combat-focused players leads to more hostile encounters, Contested may become less enjoyable for players who prefer a mix of missions and combat. When those players leave, the remaining population becomes even more combat-focused.</p>
+
+<figure><div class="label">Exhibit 03 / System dynamics</div>
+
+<h3>Individual choice can amplify collective risk</h3>
+
+<svg viewbox="0 0 600 360" role="img" aria-label="Migration increases combat concentration, which increases encounter risk, reducing hybrid utility and increasing migration"><defs><marker id="b" markerwidth="8" markerheight="8" refx="7" refy="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#53616f"></path></marker></defs><g fill="none" stroke="#53616f" stroke-width="1.5" marker-end="url(#b)"><path d="M390 40Q500 40 500 125"></path><path d="M500 190Q500 280 395 280"></path><path d="M210 280Q100 280 100 195"></path><path d="M100 125Q100 40 205 40"></path></g><g><rect x="210" y="10" width="180" height="60" rx="4" fill="#dce5f2"></rect><rect x="405" y="130" width="190" height="60" rx="4" fill="#efdfE7"></rect><rect x="210" y="250" width="180" height="60" rx="4" fill="#efdfE7"></rect><rect x="5" y="130" width="190" height="60" rx="4" fill="#e8e2f0"></rect></g><g text-anchor="middle" font-size="17" font-weight="600"><text x="300" y="46">Neutral migration</text><text x="500" y="155">Combat player</text><text x="500" y="176">concentration</text><text x="300" y="275">Hostile encounter</text><text x="300" y="296">probability</text><text x="100" y="155">Hybrid player</text><text x="100" y="176">utility</text><text x="466" y="75">+</text><text x="466" y="250">+</text><text x="134" y="250">−</text><text x="134" y="75">−</text><text x="300" y="157" font-size="32">R1</text><text x="300" y="180" font-size="13">Reinforcing loop</text></g></svg>
+<figcaption>A decline in hybrid-player enjoyment can trigger further migration. Two negative causal links create a reinforcing loop. Relationships are hypotheses; encounter frequency also depends on matchmaking, lobby size and behavior.</figcaption></figure>
+<p>This is a reinforcing feedback loop: an initial change creates conditions that amplify that same change. Nor is it inevitable: the departure of easy targets might make Contested less attractive to hunters, creating an opposing force.</p>
+
+<h2>05. How much reward is enough to offset the risk?</h2>
+
+<p>Game theory gives us a way to think about this decision. Players weigh the rewards they expect to earn, the equipment they might lose, the enjoyment they get from playing and the time they invest. Crucially, those trade-offs depend on what other players do. Economists call the combined value of these factors expected utility. In the model below, p represents the chance of escaping successfully, R the reward retained on escape, L the equipment lost on failure, E the enjoyment of playing and C the time cost.</p>
+
+<div class="formula">U = pR − (1 − p)L + E − C</div>
+
+<p>For a simplified monetary comparison, assume entertainment and time costs are equal across modes. If the Neutral reward is R and Contested offers a proportional premium r, the break-even extraction probability is:</p>
+
+<div class="formula">p<sub>C</sub>* = p<sub>N</sub>(R + L) / [R(1 + r) + L]</div>
+
+<p>The key point is that the chance of escaping is not fixed. As more mission-focused players leave, the risk of being attacked may increase. A reward bonus that initially made Contested worthwhile could eventually become too small to justify the risk, even though the bonus itself has not changed.</p>
+
+<figure><div class="label">Exhibit 04 / Interactive sensitivity analysis</div>
+
+<h3>When does the premium compensate for risk?</h3>
+
+<div class="sub">Baseline reward: 100 units. The premium is a hypothetical extraction-dependent reward, not a conversion of the actual XP bonus.</div>
+
+<svg id="frontier" viewbox="0 0 600 350" role="img" aria-label="Break-even extraction probability versus reward premium"></svg>
+<div class="legend chart-key">
+<span><i class="sw" style="background:#dce5f2"></i>Contested preferred</span><span><i class="sw" style="background:#efdfE7"></i>Neutral preferred</span><span><i class="sw dot" style="background:#874363"></i>Selected scenario</span>
+</div>
+
+<div class="controls">
+<label>Reward premium <output id="rv"></output><input id="r" type="range" min="0" max="200" step="5" value="20"></label><label>Contested extraction <output id="cv"></output><input id="c" type="range" min="10" max="100" step="5" value="60"></label><label>Neutral extraction <output id="nv"></output><input id="n" type="range" min="10" max="100" step="5" value="90"></label><label>Equipment loss <output id="lv"></output><input id="l" type="range" min="0" max="200" step="10" value="50"></label>
+</div>
+
+<div class="metrics" aria-live="polite">
+<div class="metric">
+<strong id="be"></strong>Break-even extraction</div>
+
+<div class="metric">
+<strong id="diff"></strong>Contested utility differential</div>
+
+</div>
+
+<figcaption>Risk-neutral model, excluding non-extraction rewards, entertainment and time differences. The actual XP bonus need not depend on successful extraction.</figcaption></figure>
+
+<h2>06. Tipping points and multiple equilibria</h2>
+
+<p>Imagine that each wave of player departures affects the next. The game could settle into a relatively balanced population, or into one dominated by players seeking combat. Both could persist over time. Between them may be a tipping point: once enough players leave, further departures become more likely. The chart below illustrates this possibility, rather than predicting an actual outcome.</p>
+
+<figure><div class="label">Exhibit 05 / Stylized population dynamics</div>
+
+<h3>A small initial shift can change the long-run state</h3>
+
+<svg id="equilibrium" viewbox="0 0 600 360" role="img" aria-label="Nonlinear response curve crossing the equilibrium line at 15, 50 and 90 percent"></svg>
+<div class="legend chart-key">
+<span><i class="sw" style="height:2px;background:#645387;vertical-align:middle"></i>Population response</span><span><i class="sw" style="height:2px;border-top:2px dashed #53616f;vertical-align:middle"></i>Unchanged population</span>
+</div>
+
+<p class="takeaway">The same rules may support different long-run player mixes, depending on where the population starts.</p>
+
+<figcaption>Assumed response F(q) = q + 2(q − 0.15)(q − 0.50)(0.90 − q). The stable fixed points are 0.15 and 0.90; 0.50 is unstable. These values are chosen to illustrate a mathematical possibility, not fitted to DMZ data.</figcaption></figure>
+<p>Imagine that Contested develops a reputation as a mode where everyone is hunting other players. Even if Infinity Ward later improves the rewards, mission-focused players may be reluctant to return because they expect the same hostile experience. The history of the game could therefore influence whether it recovers. Economists call this path dependence. The chart shows how different long-run outcomes are possible; it does not prove that reversing the update would fail to restore the original player mix.</p>
+
+<details class="technical"><summary>Technical note: equilibrium and hysteresis</summary><p>Let q be the current combat-oriented share and F(q) the next-period share. A fixed point satisfies F(q*) = q*. Local stability requires |F′(q*)| &lt; 1. Multiple stable fixed points illustrate path dependence under this assumed response function. Demonstrating hysteresis would additionally require an explicit policy parameter and a model of how the system responds when that parameter is changed and then reversed.</p>
+</details>
+
+<h2>07. Mechanics, dynamics and experience</h2>
+
+<p>The MDA framework, developed by Hunicke, LeBlanc and Zubek, separates game rules (mechanics), behavior arising from those rules (dynamics), and the resulting experience (aesthetics).<sup><a href="#r6">6</a></sup> It provides a bridge between the economic model and product design.</p>
+
+<figure><div class="label">Exhibit 06 / MDA framework</div>
+
+<h3>Changing the rules can change the experience</h3>
+
+<div class="mda">
+<div class="head">Original ecosystem</div>
+
+<div class="head">Segmented ecosystem</div>
+
+<div>
+<small>Mechanics</small><b>Shared world</b>Common objectives and universal PvP risk.</div>
+
+<div>
+<small>Mechanics</small><b>Mode choice</b>Different combat permissions and reward incentives.</div>
+
+<div>
+<small>Dynamics ↓</small><b>Diverse intentions</b>Cooperation, avoidance and confrontation.</div>
+
+<div>
+<small>Dynamics ↓</small><b>Potential sorting</b>Concentrated behavior and altered encounter risk.</div>
+
+<div>
+<small>Aesthetics ↓</small><b>Emergent uncertainty</b>Suspense, discovery and meaningful risk.</div>
+
+<div>
+<small>Aesthetics ↓</small><b>Potential predictability</b>More homogeneous experiences within each mode.</div>
+
+</div>
+
+<figcaption>Adapted from MDA (2004). Right-hand dynamics and aesthetics are hypotheses.</figcaption></figure>
+
+<h2>08. Designing incentives for the ecosystem</h2>
+
+<p>Mechanism design turns the usual game theory question around. Rather than asking how people will behave under existing rules, it asks which rules would encourage the behavior we want.<sup><a href="#r7">7</a></sup> If the goal is to make the game more accessible while preserving a mix of playstyles, its rewards and rules should make choices that benefit individual players also support that broader goal.</p>
+
+<div class="tablewrap"><table>
+<thead><tr>
+<th>Mechanism</th>
+<th>Strategic rationale</th>
+<th>Trade-off</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adaptive risk premiums</td>
+<td>Respond to changing risk and participation.</td>
+<td>Complexity, exploitation and inflation.</td>
+</tr>
+
+<tr>
+<td>Expanded bounty or reputation mechanics</td>
+<td>Create consequences for persistent aggression.</td>
+<td>Potential manipulation or punishment of legitimate combat.</td>
+</tr>
+
+<tr>
+<td>Contested-specific objectives</td>
+<td>Retain players who value risk alongside progression.</td>
+<td>May feel like mandatory PvP to completionists.</td>
+</tr>
+
+<tr>
+<td>Cooperation incentives</td>
+<td>Reward mutually beneficial cross-squad behavior.</td>
+<td>Collusion and farming.</td>
+</tr>
+
+<tr>
+<td>Behavior-aware matchmaking</td>
+<td>Preserve diversity of intentions.</td>
+<td>Queue times, imperfect classification and transparency.</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+<p>These interventions are not mutually exclusive. A sensible strategy would test combinations rather than assume one reward adjustment can solve an ecosystem-level problem. Existing bounty mechanics and announced cooperative events also offer starting points, not blank slates.<sup><a href="#r1">1</a></sup></p>
+
+<h2>09. The business lesson</h2>
+
+<p>The same problem appears wherever participants create value for one another. Insurance risk pools, financial markets, online marketplaces and social platforms all depend on who participates, not just how many people participate. Their mechanisms differ, but the common strategic question is whether individual incentives preserve the collective conditions that make participation valuable.</p>
+
+<p>Enterprise gamification offers a particularly practical analogy. Consider a sales leaderboard designed to increase outbound activity. Employees rationally optimize the metric, generating more messages. Yet if customers respond by disengaging, the mechanism has achieved its immediate target at the expense of the business outcome. This is the familiar Goodhart-type problem: a proxy becomes less useful when it becomes the objective.</p>
+
+<p>When evaluating segmentation or gamification—the use of game-like incentives in non-game settings—leaders should look beyond immediate satisfaction or activity. They should also consider how one participant’s choices affect others and how those effects change the system over time.</p>
+
+<h2>10. What would prove the hypothesis wrong?</h2>
+
+<p>This is a prospective analysis, not a verdict on the update. The introduction of PvE could bring new players into the ecosystem, and the reward premium could be sufficient to preserve a healthy hybrid population. Contested could also become less appealing to hunters as objective-oriented targets disappear.</p>
+
+<p>Infinity Ward could distinguish these outcomes through cohort-level telemetry: migration between modes, objective completion, hostile encounters per deployment, extraction rates, repeat participation and hybrid-player retention. The comparison should account for launch effects, changes in lobby size, matchmaking and concurrent events. Overall retention should be evaluated separately from the health of Contested.</p>
+
+<blockquote>The challenge is no longer simply understanding what customers want. It is understanding what happens when every customer gets to choose it.</blockquote>
+<p>Customer choice is valuable. But in systems where participants are part of the value proposition, the consequences of choice cannot be evaluated independently of the choices made by everyone else. The strategic challenge is to design for the ecosystem, not merely the individual.</p>
+
+<h2>References &amp; methodology</h2>
+
+<p class="note">Analysis dated December 2, 2026. Official mechanics are sourced below; all player distributions, probabilities, response functions and strategic interventions are illustrative or proposed. No proprietary telemetry was used.</p>
+
+<ol class="refs">
+<li id="r1">Call of Duty. <a href="https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement">Modern Warfare 4 and Warzone Season 1 Reloaded</a>. December 1, 2026.</li>
+
+<li id="r2">Infinity Ward. <a href="https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes">Modern Warfare 4 Season 1 patch notes</a>. December 2, 2026 update.</li>
+
+<li id="r3">Porter, M. E. (1996). <a href="https://hbr.org/1996/11/what-is-strategy">What Is Strategy?</a> Harvard Business Review.</li>
+
+<li id="r4">Akerlof, G. A. (1970). <a href="https://doi.org/10.2307/1879431">The Market for Lemons</a>. Quarterly Journal of Economics, 84(3), 488–500.</li>
+
+<li id="r5">Schelling, T. C. (1971). <a href="https://doi.org/10.1080/0022250X.1971.9989794">Dynamic Models of Segregation</a>. Journal of Mathematical Sociology, 1(2), 143–186.</li>
+
+<li id="r6">Hunicke, R., LeBlanc, M., &amp; Zubek, R. (2004). <a href="https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/">MDA: A Formal Approach to Game Design and Game Research</a>.</li>
+
+<li id="r7">Royal Swedish Academy of Sciences (2007). <a href="https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/">Mechanism design theory</a>.</li>
+
+</ol></article>
+</main>
+<noscript><p class="note">The interactive exhibits require JavaScript. Their captions describe the illustrative models and assumptions.</p></noscript>
+</div>
+
+<script src="{{ '/assets/self-selection-trap/article.js' | relative_url }}"></script>
