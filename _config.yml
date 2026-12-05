@@ -21,6 +21,7 @@ exclude:
   - scripts
   - README.md
   - vendor
+  - assets/midterms-2026/linkedin-draft.md
 
 substack:
   static_images: {}
